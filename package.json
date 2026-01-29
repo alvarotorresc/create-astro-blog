@@ -1,0 +1,33 @@
+{
+  "name": "create-astro-blog",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Create a customizable Astro blog with one command",
+  "bin": {
+    "create-astro-blog": "./bin/index.js"
+  },
+  "files": [
+    "bin"
+  ],
+  "scripts": {
+    "test": "node bin/index.js test-blog"
+  },
+  "keywords": [
+    "create",
+    "astro",
+    "blog",
+    "template",
+    "cli",
+    "generator"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "prompts": "^2.4.2",
+    "kleur": "^4.1.5",
+    "degit": "^2.8.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
